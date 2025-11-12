@@ -1,4 +1,4 @@
 [submodule "src"]
 	path = src
-	url = https://github.com/radxa/kernel.git
-	branch = linux-6.17.1
+	url = https://github.com/nascs/kernel.git
+	branch = william_linux-6.17.1
